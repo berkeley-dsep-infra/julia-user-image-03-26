@@ -1,5 +1,5 @@
 
-FROM us-central1-docker.pkg.dev/ucb-datahub-2018/base-images-repo/base-python-image:9e37eaf
+FROM us-central1-docker.pkg.dev/ucb-datahub-2018/base-images-repo/base-python-image:84231eb
 
 # -------------------------------
 # Environment for R
